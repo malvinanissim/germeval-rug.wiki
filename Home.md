@@ -1,5 +1,3 @@
-Welcome to the germeval-rug wiki!   
- 
 Important Dates  
 
 Schedule
