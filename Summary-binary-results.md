@@ -3,7 +3,7 @@
 | Classifier  | Accuracy| Fscore | Pred | Rec | F-score | |Pred | Rec | F-score | embeddings |
 |  Class-weighted SVM  | 0.779 |0.712   | 0.740 | 0.580   | 0.639 | | 0.805 | 0.881 | 0.841 | 52d TW
 |  Class-weighted SVM  | 0.7789 |0.739 | 0.711| 0.578   | 0.637| | 0.804| 0.881| 0.840 | 52 d TW + 52d WIKI FeatUnion
-|  Class-weighted SVM  | 0.778 | 0.739| 0.710225   | 0.579399  | 0.638007   || 0.804581 | 0.879839 | 0.840497 | 52d WIKI
+|  Class-weighted SVM  | 0.778 | 0.739| 0.710  | 0.579  | 0.638  || 0.804 | 0.879 | 0.840 | 52d WIKI
 |  Class-weighted SVM | 0.778 | 0.739| 0.709   | 0.580  | 0.638  || 0.805 | 0.879|  0.840 | 52d PCA WIKI+Hate
 
 
