@@ -3,7 +3,7 @@
 | ------------- |------------- | ------------- | ------------- |------------- |
 | Classifier  | Accuracy| Fscore | embeddings | Profanity
 |  Class-weighted SVM | 0.732 |0.421  | 52D De Twitter embeddings
-|  Class-weighted SVM | 0.7260 |0.427| 0.711| 52 d TW + 52d WIKI FeatUnion | 0.500   0.029   0.0560
+|  Class-weighted SVM | 0.7260 |0.427| 52 d TW + 52d WIKI FeatUnion | 0.500   0.029   0.0560
 |  Class-weighted SVM  |  0.730 | 0.419| 52d WIKI
 |  Class-weighted SVM | 0.732 | 0.421| 52d PCA WIKI+Hate
 
